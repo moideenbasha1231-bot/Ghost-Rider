@@ -1,8 +1,8 @@
 {
   "appName": "Moideen Auto",
-  "versionName": "1.0.0",
-  "versionCode": 1,
-  "apkUrl": "https://github.com/moideenbasha1231-bot/Ghost-Rider/releases/download/V1.0.0/Moideen.Auto.apk",
-  "sha256":"15d2dfa0c034b8fa62c924e541fb9774cf5dcbd1cabe212a69dad78997612dd4"
-  "changelog": "Initial release - Moideen Auto"
+  "versionName": "1.0.1",
+  "versionCode": 2,
+  "apkUrl": "https://github.com/moideenbasha1231-bot/Ghost-Rider/releases/download/V1.0.1/Moideen.Auto.apk",
+  "sha256":"1f846a83f195c70cf87a5e9cbc78ce6891ad0fb8cd98180503c56a20e6df0b36"
+  "changelog": "Moideen Auto update"
 }
